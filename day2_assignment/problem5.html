@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Banking Account Opening</title>
+</head>
+<body>
+    <header>
+        <center><h1>Digital Banking Account Opening</h1></center>
+    </header>
+
+    <fieldset>
+                <legend>Customer Details For Account Opening</legend>
+                <form action="">
+
+                    <table>
+                        <tr>
+                            <td>Fullname</td>
+                            <td><input type="text" required placeholder="Enter your Fullname" title="Enter Firstname and lastname"></td>
+                        </tr>
+                        <tr>
+                            <td>Email</td>
+                            <td><input type="email" name="" id="" required placeholder="Enter your Email" title=" like example@gmail.com"></td>
+                        </tr>
+
+                        <tr>
+                            <td>Phone Number</td>
+                            <td><input type="tel" name="" id="" pattern="[5-9]{1}[0-9]{9}" placeholder="Ten digit mobile number" 
+                                 title="Enter only 10 digit number"required
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>PAN number</td>
+                            <td><input type="text" name="" id="" pattern="^[A-Z]{5}[0-9]{4}[A-Z]{1}$"  placeholder="ABCDE1234F"
+                            required></td>
+                        </tr>
+                        <tr>
+                            <td>IFSC Code</td>
+                            <td><input type="text" name="" id="" pattern="^[A-Z]{4}0[A-Z0-9]{6}" placeholder="CNRB0001231"
+                            required></td>
+                        </tr>
+
+                        <tr>
+                            <td><label for="">Account type</label></td>
+                            <td>
+                                <input list="accountype" placeholder="Select account type" required>
+
+                                <datalist id="accountype">
+                                    <option value="Savings">
+                                    <option value="Current">
+                                    <option value="Salary">
+                                    <option value="Fixed Deposit">
+                                </datalist>
+                            </td>
+                        </tr>
+                        <tr>
+                    <td><label for="age">Age</label></td>
+                    <td>
+                        <input type="number" id="age" name="age" min="18" max="60" step="1" required>
+                    </td>
+                </tr>
+
+                        <tr>
+                            <td>DOB</td>
+                            <td><input type="date" name="" id="" max="2008-12-31" required></td>
+                        </tr>
+
+                        <tr>
+                            <td><label for="">Monthly Income</label></td>
+                            <td><input type="number" name="" id="" step="1000" placeholder="Ex: 25000" required></td>
+                        </tr>
+
+                        <tr>
+                            <td><label for="">Upload ID proof</label></td>
+                            <td><input type="file" name="" id=""></td>
+                        </tr>
+
+                        <tr>
+                            <td >
+                                <input type="submit" value="Submit">
+                                <input type="reset" value="Clear">
+                            </td>
+                        </tr>
+
+                    </table>
+                </form>
+    </fieldset>
+</body>
+</html>
